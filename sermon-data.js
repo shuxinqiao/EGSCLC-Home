@@ -3,6 +3,32 @@
 // Existing editorial translations are retained; new titles use the original channel wording.
 export const sermons = [
   {
+    "id": "VrG0sDLvo6Y",
+    "date": "2026-11-22",
+    "title": {
+      "zh-Hans": "真的累了",
+      "zh-Hant": "真的累了",
+      "en": "真的累了"
+    },
+    "scripture": "",
+    "sourceTitle": "愛城信義會善牧堂 2026年11月22日 主日崇拜 真的累了",
+    "url": "https://www.youtube.com/watch?v=VrG0sDLvo6Y",
+    "thumbnail": "https://i.ytimg.com/vi/VrG0sDLvo6Y/hqdefault.jpg"
+  },
+  {
+    "id": "1PSBlwEgx9E",
+    "date": "2026-11-15",
+    "title": {
+      "zh-Hans": "上帝做了很多事",
+      "zh-Hant": "上帝做了很多事",
+      "en": "上帝做了很多事"
+    },
+    "scripture": "",
+    "sourceTitle": "愛城信義會善牧堂 2026年11月15日 主日崇拜 上帝做了很多事",
+    "url": "https://www.youtube.com/watch?v=1PSBlwEgx9E",
+    "thumbnail": "https://i.ytimg.com/vi/1PSBlwEgx9E/hqdefault.jpg"
+  },
+  {
     "id": "eO5ZeEeyD1k",
     "date": "2026-11-08",
     "title": {
