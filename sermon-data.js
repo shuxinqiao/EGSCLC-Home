@@ -3,6 +3,19 @@
 // Existing editorial translations are retained; new titles use the original channel wording.
 export const sermons = [
   {
+    "id": "rNjN6Ah9pS4",
+    "date": "2026-11-29",
+    "title": {
+      "zh-Hans": "謙卑順服",
+      "zh-Hant": "謙卑順服",
+      "en": "謙卑順服"
+    },
+    "scripture": "",
+    "sourceTitle": "愛城信義會善牧堂 2026年11月29日 主日崇拜 謙卑順服",
+    "url": "https://www.youtube.com/watch?v=rNjN6Ah9pS4",
+    "thumbnail": "https://i.ytimg.com/vi/rNjN6Ah9pS4/hqdefault.jpg"
+  },
+  {
     "id": "VrG0sDLvo6Y",
     "date": "2026-11-22",
     "title": {
