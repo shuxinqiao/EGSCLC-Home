@@ -3,6 +3,19 @@
 // Existing editorial translations are retained; new titles use the original channel wording.
 export const sermons = [
   {
+    "id": "q6WRCeEbqyg",
+    "date": "2026-12-06",
+    "title": {
+      "zh-Hans": "早知道",
+      "zh-Hant": "早知道",
+      "en": "早知道"
+    },
+    "scripture": "",
+    "sourceTitle": "愛城信義會善牧堂 2026年12月6日 主日崇拜 早知道",
+    "url": "https://www.youtube.com/watch?v=q6WRCeEbqyg",
+    "thumbnail": "https://i.ytimg.com/vi/q6WRCeEbqyg/hqdefault.jpg"
+  },
+  {
     "id": "rNjN6Ah9pS4",
     "date": "2026-11-29",
     "title": {
