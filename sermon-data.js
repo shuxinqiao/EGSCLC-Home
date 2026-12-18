@@ -3,6 +3,19 @@
 // Existing editorial translations are retained; new titles use the original channel wording.
 export const sermons = [
   {
+    "id": "BNbUTOMtwCk",
+    "date": "2026-12-13",
+    "title": {
+      "zh-Hans": "普通人的不平凡",
+      "zh-Hant": "普通人的不平凡",
+      "en": "普通人的不平凡"
+    },
+    "scripture": "",
+    "sourceTitle": "愛城信義會善牧堂 2026年12月13日 主日崇拜 普通人的不平凡",
+    "url": "https://www.youtube.com/watch?v=BNbUTOMtwCk",
+    "thumbnail": "https://i.ytimg.com/vi/BNbUTOMtwCk/hqdefault.jpg"
+  },
+  {
     "id": "q6WRCeEbqyg",
     "date": "2026-12-06",
     "title": {
